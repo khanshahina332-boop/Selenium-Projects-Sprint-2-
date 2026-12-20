@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      
+            <class name="com.Hospital.MediCareAutomation.HomePageTest"/>
+
+            <class name="com.Hospital.MediCareAutomation.DoctorSearchTest"/>
+
+            <class name="com.Hospital.MediCareAutomation.BookingTest"/>
+
+            <class name="com.Hospital.MediCareAutomation.AppointmentBookingTest"/>
+
+            <class name="com.Hospital.MediCareAutomation.AppointmentManagementTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
